@@ -1,0 +1,11 @@
+timestamp,city,temperature,condition,humidity,feels_like
+2026-05-11 09:49:47,Manila,28 °C,Cloudy,75%,30 °C
+2026-05-11 10:49:47,Manila,29 °C,Partly Cloudy,75%,31 °C
+2026-05-11 11:49:47,Manila,31 °C,Sunny,75%,33 °C
+2026-05-11 12:49:47,Manila,33 °C,Sunny,75%,35 °C
+2026-05-11 13:49:47,Manila,32 °C,Sunny,75%,34 °C
+2026-05-11 14:49:47,Manila,31 °C,Overcast,75%,33 °C
+2026-05-11 15:49:47,Manila,30 °C,Light Rain,75%,32 °C
+2026-05-11 16:49:47,Manila,29 °C,Rain,75%,31 °C
+2026-05-11 17:49:47,Manila,28 °C,Cloudy,75%,30 °C
+2026-05-11 18:49:47,Manila,27 °C,Cloudy,75%,29 °C
